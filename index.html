@@ -151,7 +151,7 @@ h2{font-size:1.2rem;margin-bottom:8px}
       <div class="countdown-caption" id="countdown-status">TRACKING PERIOD ACTIVE</div>
     </div>
     <p class="small">कृपया अपनी रिक्वेस्ट से जुड़ी जानकारी ध्यान से सुरक्षित रखें। लगभग 15 दिनों के भीतर अपडेट के लिए फॉलो-अप करें। अनबैन का निर्णय Garena की जाँच पर निर्भर करेगा।</p>
-    <button class="btn" onclick="location.reload()">NEW REQUEST</button>
+    <button class="btn" onclick="startNewRequest()">NEW REQUEST</button>
   </section>
 
   <!-- QR IMAGE KEPT FOR A POSSIBLE FUTURE UPDATE; HIDDEN AND UNUSED FOR NOW.
@@ -288,6 +288,13 @@ function submitRequest(){
     try{if(typeof confetti==="function"){confetti({particleCount:80,spread:70,origin:{y:.6}});}}catch(error){}
     start15DayTimer(submittedAt);
   },1000);
+}
+
+function startNewRequest(){
+  /* Clear the saved request so the page starts again at Step 1. */
+  try{localStorage.removeItem(STORAGE_KEY);}catch(error){}
+  clearInterval(timerInterval);
+  location.reload();
 }
 
 function start15DayTimer(startTime){
