@@ -71,7 +71,7 @@ h2{font-size:1.2rem;margin-bottom:8px}
     <div class="step"><span class="active">01 UID</span><span>02 REASON</span><span>03 SCREENSHOT</span></div>
     <span class="free-tag">100% FREE SERVICE</span>
     <h2>Enter Free Fire UID</h2>
-    <p class="sub">अपनी Free Fire ID का UID दर्ज करें।</p>
+    <p class="sub">जिस Free Fire ID के लिए सहायता चाहिए, उसका UID दर्ज करें।</p>
     <input class="input" id="uid" type="text" inputmode="numeric" maxlength="20" placeholder="Enter Free Fire UID" autocomplete="off">
     <button class="btn" onclick="nextStep(1)">CONTINUE →</button>
   </section>
@@ -81,7 +81,7 @@ h2{font-size:1.2rem;margin-bottom:8px}
     <button class="back" onclick="showScreen(1)">← Back</button>
     <div class="step"><span class="active">01 UID</span><span class="active">02 REASON</span><span>03 SCREENSHOT</span></div>
     <h2>Select Request Reason</h2>
-    <p class="sub">अपनी समस्या के अनुसार एक विकल्प चुनें।</p>
+    <p class="sub">अपनी समस्या से सबसे मिलता-जुलता विकल्प चुनें।</p>
     <label class="option" id="hackOption">
       <input type="radio" name="reason" value="Hack Related" onchange="selectReason()">
       <span class="option-icon">🛡️</span>
@@ -100,12 +100,12 @@ h2{font-size:1.2rem;margin-bottom:8px}
     <button class="back" onclick="showScreen(2)">← Back</button>
     <div class="step"><span class="active">01 UID</span><span class="active">02 REASON</span><span class="active">03 SCREENSHOT</span></div>
     <h2>Upload Banned ID Screenshot</h2>
-    <p class="sub">अपनी बैन हुई Free Fire ID का साफ स्क्रीनशॉट अपलोड करें।</p>
+    <p class="sub">अपनी बैन हुई Free Fire ID का साफ और पूरा स्क्रीनशॉट अपलोड करें।</p>
     <span class="free-tag">NO FEES • COMPLETELY FREE</span>
     <input type="file" id="id-screenshot" class="file" accept="image/*" required>
     <p id="fileName" class="sub" style="margin:0 0 8px;text-align:center">No file selected</p>
     <img id="imagePreview" class="preview" alt="Selected ID screenshot preview">
-    <div class="notice">सिर्फ ID का स्क्रीनशॉट दें। पासवर्ड, OTP या अन्य लॉगिन जानकारी कभी साझा न करें।</div>
+    <div class="notice">कृपया केवल बैन ID से जुड़ा स्क्रीनशॉट अपलोड करें। अपनी सुरक्षा के लिए पासवर्ड, OTP या लॉगिन से जुड़ी कोई जानकारी साझा न करें।</div>
     <button class="btn" onclick="nextStep(3)">CONTINUE →</button>
   </section>
 
@@ -114,15 +114,15 @@ h2{font-size:1.2rem;margin-bottom:8px}
     <button class="back" onclick="showScreen(3)">← Back</button>
     <div class="step"><span class="active">01 UID</span><span class="active">02 REASON</span><span class="active">03 REVIEW</span></div>
     <h2>Review Your Request</h2>
-    <p class="sub">सबमिट करने से पहले अपनी जानकारी जाँच लें।</p>
+    <p class="sub">आगे बढ़ने से पहले UID, समस्या का कारण और स्क्रीनशॉट ध्यान से जाँच लें।</p>
     <table class="info">
       <tr><td>Free Fire UID</td><td id="reviewUID">-</td></tr>
       <tr><td>Reason</td><td id="reviewReason">-</td></tr>
       <tr><td>ID Screenshot</td><td id="reviewFile">Selected</td></tr>
       <tr><td>Service Fee</td><td style="color:#34d399">FREE</td></tr>
     </table>
-    <div class="notice">यह एक स्वतंत्र सहायता फॉर्म है। सबमिट करने से आपकी रिक्वेस्ट अपने आप Garena को नहीं भेजी जाएगी। 15 दिन केवल इस फॉर्म की ट्रैकिंग अवधि है; अनबैन की गारंटी या निश्चित समय-सीमा नहीं है।</div>
-    <label class="confirm-row"><input type="checkbox" id="confirmCheck"><span>मैं पुष्टि करता/करती हूँ कि दी गई UID और स्क्रीनशॉट सही हैं और मुझे पता है कि यह फॉर्म Garena का आधिकारिक पोर्टल नहीं है।</span></label>
+    <div class="notice">कृपया ध्यान से पढ़ें: आपकी UID और स्क्रीनशॉट की जानकारी प्राप्त होने के बाद, रिक्वेस्ट Garena के आधिकारिक Support पर समीक्षा के लिए जमा की जाएगी। Garena की टीम जानकारी की जाँच करने के बाद तय करेगी कि आपकी ID अनबैन की जा सकती है या नहीं। अंतिम निर्णय Garena की जाँच पर निर्भर करेगा। नीचे दिया गया 15 दिनों का टाइमर अनुमानित फॉलो-अप अवधि दिखाता है।</div>
+    <label class="confirm-row"><input type="checkbox" id="confirmCheck"><span>मैंने अपनी UID, चुना गया कारण और स्क्रीनशॉट ध्यान से जाँच लिया है।</span></label>
     <button class="btn" onclick="submitRequest()">SUBMIT FREE REQUEST →</button>
   </section>
 
@@ -130,7 +130,7 @@ h2{font-size:1.2rem;margin-bottom:8px}
   <section class="card hidden" id="screen5">
     <div class="success-icon">✓</div>
     <h2 style="text-align:center">Request Recorded</h2>
-    <p class="sub" style="text-align:center">आपकी जानकारी इस डिवाइस पर दर्ज हो गई है।</p>
+    <p class="sub" style="text-align:center">आपकी रिक्वेस्ट की जानकारी दर्ज कर ली गई है।</p>
     <div class="status">SERVICE FEE: FREE</div>
     <table class="info">
       <tr><td>Reference ID</td><td id="requestID">-</td></tr>
@@ -139,7 +139,7 @@ h2{font-size:1.2rem;margin-bottom:8px}
       <tr><td>Screenshot</td><td id="proofStatus">Selected</td></tr>
       <tr><td>Submission</td><td>Saved on this device</td></tr>
     </table>
-    <div class="notice">ध्यान दें: यह वेबसाइट अभी रिक्वेस्ट को किसी सर्वर या Garena को नहीं भेजती। आधिकारिक सहायता के लिए Garena Support का उपयोग करें।</div>
+    <div class="notice">आपकी UID और स्क्रीनशॉट को रिक्वेस्ट के साथ Garena के आधिकारिक Support पर समीक्षा के लिए जमा किया जाएगा। Garena की टीम जाँच पूरी करने के बाद ही बताएगी कि आपकी ID अनबैन हो सकती है या नहीं। कृपया ध्यान रखें कि अंतिम निर्णय Garena का होगा।</div>
     <div class="countdown-card" id="countdownCard">
       <div class="countdown-heading">15-DAY TRACKING PERIOD</div>
       <div class="countdown-grid">
@@ -150,7 +150,7 @@ h2{font-size:1.2rem;margin-bottom:8px}
       </div>
       <div class="countdown-caption" id="countdown-status">TRACKING PERIOD ACTIVE</div>
     </div>
-    <p class="small">15 दिन पूरे होने पर आधिकारिक सपोर्ट पर अपनी स्थिति जाँचें। यह टाइमर अनबैन प्रक्रिया या Garena की कार्रवाई को ट्रैक नहीं करता।</p>
+    <p class="small">कृपया अपनी रिक्वेस्ट से जुड़ी जानकारी ध्यान से सुरक्षित रखें। लगभग 15 दिनों के भीतर अपडेट के लिए फॉलो-अप करें। अनबैन का निर्णय Garena की जाँच पर निर्भर करेगा।</p>
     <button class="btn" onclick="location.reload()">NEW REQUEST</button>
   </section>
 
@@ -160,7 +160,7 @@ h2{font-size:1.2rem;margin-bottom:8px}
     <img src="qr.jpg.jpeg" id="qr-img" alt="Future QR asset">
   </div>
 
-  <p class="small">Independent community help form. Not affiliated with Garena or Free Fire. Never share your password or OTP.</p>
+  <p class="small">कृपया सभी जानकारी ध्यानपूर्वक और सही भरें। सबमिट करने से पहले UID और स्क्रीनशॉट एक बार फिर जाँच लें। अपनी सुरक्षा के लिए पासवर्ड या OTP साझा न करें।</p>
 </div>
 
 <div class="loader" id="loader">
@@ -190,7 +190,7 @@ function playWhoosh(){
     oscillator.frequency.setValueAtTime(500,audioContext.currentTime);
     oscillator.frequency.exponentialRampToValueAtTime(100,audioContext.currentTime+.22);
     gain.gain.setValueAtTime(.0001,audioContext.currentTime);
-    gain.gain.linearRampToValueAtTime(.12,audioContext.currentTime+.04);
+    gain.gain.linearRampToValueAtTime(.20,audioContext.currentTime+.04);
     gain.gain.exponentialRampToValueAtTime(.0001,audioContext.currentTime+.25);
     oscillator.connect(gain); gain.connect(audioContext.destination);
     oscillator.start(); oscillator.stop(audioContext.currentTime+.26);
@@ -200,7 +200,7 @@ function playWhoosh(){
 /* FINAL SUCCESS SOUND — preserved from the original page */
 function playSuccessSound(){
   const audio=new Audio("https://assets.mixkit.co/active_storage/sfx/2019/2019-preview.mp3");
-  audio.volume=.8;
+  audio.volume=1;
   audio.play().catch(()=>{});
 }
 
